@@ -73,6 +73,8 @@ Want to add something? Read the [contribution guidelines](CONTRIBUTING.md) first
 
 - [dual-r9700-vllm-proxmox](https://github.com/bkvargyas/dual-r9700-vllm-proxmox) - Guide to running 2× R9700 in a Proxmox VM. Includes the four fixes needed to make GPU↔GPU P2P work under passthrough. 2 profiles: FP8 + DFlash2 and MXFP4-W4A8 + DFlash2-FP8. 922k token KV cache, 160 combined tok/s decode.
 
+- [Radeon Foundry](https://github.com/arunniperk/radeon-foundry) - Linux setup scripts, HIP launch profiles and local LLM benchmarks for the 16 GB Radeon RX 9070 XT (gfx1201), including expert offloading to system RAM.
+
 ## Benchmarks and monitoring
 
 - [BetterBench](https://github.com/GGZ14/BetterBench) - Percentile-based benchmark for any OpenAI-compatible `/v1` endpoint (vLLM, llama.cpp, SGLang, Ollama, LM Studio). Includes a paired A/B mode built to resolve ~1% differences. Writes a self-contained HTML report beside its JSON.
